@@ -3815,6 +3815,24 @@
         "volume": 12098422637,
         "volume_24h": 5475062660
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 3.87,
+      "sell": 3.91,
+      "avg": 3.89,
+      "buy_demand": {
+        "value": 34213253524.309994,
+        "orders": 40,
+        "volume": 9404285305,
+        "volume_24h": 5475062660
+      },
+      "sell_demand": {
+        "value": 53925110929.61999,
+        "orders": 107,
+        "volume": 12235118330,
+        "volume_24h": 5475062660
+      }
     }
   ],
   "Pyerite": [
@@ -7631,6 +7649,24 @@
         "value": 77896213970.83005,
         "orders": 131,
         "volume": 4540219904,
+        "volume_24h": 2656643187
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 15.0,
+      "sell": 15.5,
+      "avg": 15.25,
+      "buy_demand": {
+        "value": 56927425076.77,
+        "orders": 38,
+        "volume": 4144763049,
+        "volume_24h": 2656643187
+      },
+      "sell_demand": {
+        "value": 74775227212.61003,
+        "orders": 127,
+        "volume": 4276965309,
         "volume_24h": 2656643187
       }
     }
@@ -11451,6 +11487,24 @@
         "volume": 964943914,
         "volume_24h": 735461923
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 55.19,
+      "sell": 59.91,
+      "avg": 57.55,
+      "buy_demand": {
+        "value": 8087693654.509999,
+        "orders": 18,
+        "volume": 148104821,
+        "volume_24h": 735461923
+      },
+      "sell_demand": {
+        "value": 65367558075.119995,
+        "orders": 27,
+        "volume": 1055524123,
+        "volume_24h": 735461923
+      }
     }
   ],
   "Isogen": [
@@ -15267,6 +15321,24 @@
         "value": 127763955440.50002,
         "orders": 89,
         "volume": 553381209,
+        "volume_24h": 246790888
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 199.1,
+      "sell": 209.8,
+      "avg": 204.45,
+      "buy_demand": {
+        "value": 10881392068.3,
+        "orders": 22,
+        "volume": 55293473,
+        "volume_24h": 246790888
+      },
+      "sell_demand": {
+        "value": 130632605496.90001,
+        "orders": 95,
+        "volume": 567095024,
         "volume_24h": 246790888
       }
     }
@@ -19087,6 +19159,24 @@
         "volume": 137760378,
         "volume_24h": 45496243
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 710.0,
+      "sell": 827.8,
+      "avg": 768.9,
+      "buy_demand": {
+        "value": 67333374399.20001,
+        "orders": 71,
+        "volume": 109506955,
+        "volume_24h": 45496243
+      },
+      "sell_demand": {
+        "value": 125608548680.40001,
+        "orders": 74,
+        "volume": 145130001,
+        "volume_24h": 45496243
+      }
     }
   ],
   "Zydrine": [
@@ -22903,6 +22993,24 @@
         "value": 124013703792.0,
         "orders": 58,
         "volume": 109186546,
+        "volume_24h": 29792021
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 1010.0,
+      "sell": 1037.0,
+      "avg": 1023.5,
+      "buy_demand": {
+        "value": 7774877208.5,
+        "orders": 30,
+        "volume": 7795938,
+        "volume_24h": 29792021
+      },
+      "sell_demand": {
+        "value": 119970610724.0,
+        "orders": 57,
+        "volume": 105293178,
         "volume_24h": 29792021
       }
     }
@@ -26723,6 +26831,24 @@
         "volume": 115706180,
         "volume_24h": 18311166
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 1900.0,
+      "sell": 2018.0,
+      "avg": 1959.0,
+      "buy_demand": {
+        "value": 24787603901.0,
+        "orders": 27,
+        "volume": 13381142,
+        "volume_24h": 18311166
+      },
+      "sell_demand": {
+        "value": 270522380822.0,
+        "orders": 82,
+        "volume": 118315475,
+        "volume_24h": 18311166
+      }
     }
   ],
   "Morphite": [
@@ -30541,6 +30667,24 @@
         "volume": 7917655,
         "volume_24h": 2533548
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 17600.0,
+      "sell": 18150.0,
+      "avg": 17875.0,
+      "buy_demand": {
+        "value": 62158052030.0,
+        "orders": 33,
+        "volume": 3722790,
+        "volume_24h": 2533548
+      },
+      "sell_demand": {
+        "value": 150540004320.0,
+        "orders": 55,
+        "volume": 7972310,
+        "volume_24h": 2533548
+      }
     }
   ],
   "PLEX": [
@@ -34347,6 +34491,24 @@
       "buy": 5160000.0,
       "sell": 5372000.0,
       "avg": 5266000.0,
+      "buy_demand": {
+        "value": 0,
+        "orders": 0,
+        "volume": 0,
+        "volume_24h": 0
+      },
+      "sell_demand": {
+        "value": 0,
+        "orders": 0,
+        "volume": 0,
+        "volume_24h": 0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 5200000.0,
+      "sell": 5300000.0,
+      "avg": 5250000.0,
       "buy_demand": {
         "value": 0,
         "orders": 0,
@@ -38177,6 +38339,24 @@
         "volume": 2304,
         "volume_24h": 1767
       }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 438100000.0,
+      "sell": 457500000.0,
+      "avg": 447800000.0,
+      "buy_demand": {
+        "value": 498754600000.0,
+        "orders": 58,
+        "volume": 731,
+        "volume_24h": 1767
+      },
+      "sell_demand": {
+        "value": 1722131100000.0,
+        "orders": 214,
+        "volume": 2323,
+        "volume_24h": 1767
+      }
     }
   ],
   "Large Skill Injector": [
@@ -41993,6 +42173,24 @@
         "value": 103428000000.0,
         "orders": 34,
         "volume": 680,
+        "volume_24h": 309
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "buy": 691900000.0,
+      "sell": 721600000.0,
+      "avg": 706750000.0,
+      "buy_demand": {
+        "value": 6995320000.0,
+        "orders": 27,
+        "volume": 264,
+        "volume_24h": 309
+      },
+      "sell_demand": {
+        "value": 115519200000.0,
+        "orders": 35,
+        "volume": 762,
         "volume_24h": 309
       }
     }
